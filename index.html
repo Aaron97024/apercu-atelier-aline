@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L’Atelier d’Aline · Maquette interactive par Aaro Studio</title>
+<meta name="description" content="Maquette interactive de L’Atelier d’Aline. Composez un plateau de mignardises ou imaginez votre buffet sur mesure à Lieusaint.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L’Atelier d’Aline · Maquette interactive">
+<meta property="og:description" content="Découvrez les créations de l’atelier et composez un plateau de mignardises. Démonstration sans commande réelle.">
+<meta property="og:url" content="https://aaron97024.github.io/apercu-atelier-aline/">
+<meta property="og:image" content="https://aaron97024.github.io/apercu-atelier-aline/apercu.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L’accueil de L’Atelier d’Aline et le choix des mignardises sur téléphone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#fff9f4">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="style.css">
+</head><body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="tray" viewBox="0 0 32 32"><path d="M2 23h28m-25-3a11 11 0 0 1 22 0H5Zm11-11V6m-2 0h4M6 26h20M10 15q1-2 4-2"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="spark" viewBox="0 0 32 32"><path d="M16 1Q16 16 31 16Q16 16 16 31Q16 16 1 16Q16 16 16 1Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22c-3-4-8-9-8-13a8 8 0 0 1 16 0c0 4-5 9-8 13Z"/><circle cx="12" cy="9" r="2.7"/></symbol>
+<symbol id="flower" viewBox="0 0 60 60"><path fill="currentColor" stroke="none" d="M30 14C36-6 54 3 43 21C62 12 66 34 46 34C66 44 51 59 38 43C45 63 17 63 24 43C9 60-4 42 14 34C-7 32 1 12 18 21C7 3 24-6 30 14Z"/><circle cx="30" cy="30" r="6" fill="var(--cream)" stroke="none"/></symbol>
+</defs></svg>
+<a class="skip" href="#accueil">Aller au contenu</a>
+<header><div class="wrap bar">
+<a href="#accueil" class="brand" aria-label="L’Atelier d’Aline, accueil"><img src="assets/logo.png" width="82" height="82" alt="L’Atelier d’Aline"></a>
+<nav id="links"><a href="#creations">Mes créations</a><a href="#atelier">L’atelier</a><a href="#entreprises">Entreprises</a><a href="#infos">Infos pratiques</a><a href="#contact">Contact</a></nav>
+<button class="pill light bag" data-order="plateau"><svg><use href="#tray"/></svg>Mon plateau <span id="qty">0</span></button>
+<button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><span></span><span></span></button>
+</div></header>
+<main id="accueil">
+<section class="hero"><div class="wrap intro">
+<div class="opening"><div class="eyebrow"><svg><use href="#spark"/></svg>Maquette · Pâtisserie & traiteur</div>
+<h1>L’Atelier<br><em>d’Aline</em><svg class="orn" viewBox="0 0 90 82" aria-hidden="true"><path d="M4 50Q6 28 17 5M22 59Q43 30 72 16M32 77Q60 64 84 66"/></svg></h1>
+<p>Des mignardises aux gâteaux de fête, je prépare vos envies sucrées et salées sur commande, à Lieusaint.</p>
+<div class="actions"><button data-order="plateau" class="pill solid">Composer mon plateau</button><a class="under" href="#creations">Voir les créations</a></div>
+</div>
+<div class="showcase" aria-label="À la une" role="group">
+<div class="framed"><div class="photos" id="photos">
+<img src="assets/baies.jpeg" alt="Gâteau de fête garni de fruits rouges et de crème" fetchpriority="high" class="shown">
+<img src="assets/plateau.jpeg" alt="Choux, tartelettes et bouchées au chocolat sur un plateau">
+<img src="assets/sale.jpeg" alt="Assortiment salé de petits sandwichs garnis">
+</div>
+<div class="seal" aria-hidden="true"><svg viewBox="0 0 130 130"><path id="circle" d="M65 65m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0" fill="none" stroke="none"/><text><textPath href="#circle" textLength="281">FAIT MAISON ✳ FAIT MAISON ✳ </textPath></text><path d="M36 67C37 47 59 47 64 60C72 40 95 50 93 66Q92 82 64 94Q36 80 36 67Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+</div>
+<div class="paging"><div id="dots"><button aria-label="Gâteaux de fête" aria-pressed="true"></button><button aria-label="Mignardises" aria-pressed="false"></button><button aria-label="Buffets salés" aria-pressed="false"></button></div><span id="caption" aria-live="polite">Gâteau aux fruits rouges</span></div>
+</div></div></section>
+<div class="ribbon"><div class="wrap"><span><svg><use href="#pin"/></svg>Retrait à Lieusaint (77)</span><svg><use href="#spark"/></svg><span>Livraison en Île-de-France</span><svg><use href="#spark"/></svg><span>Créations sur mesure</span></div></div>
+<section class="wrap block" id="creations">
+<div class="label">La galerie</div><div class="headline"><h2>Mes <em>créations</em></h2>
+<div id="filters" aria-label="Catégories"><button aria-pressed="true">Tout</button><button>Mignardises</button><button>Gâteaux</button><button>Salé</button></div></div>
+<div id="gallery"></div><div class="center"><button id="more" class="pill light">Voir plus de créations</button></div>
+</section>
+<section class="feature"><div class="wrap duo"><div class="picture"><img src="assets/pistache.jpeg" loading="lazy" alt="Détail d’un plateau de petites pâtisseries"></div>
+<div><div class="label">Mignardises à la carte</div><h2>Un plateau <br><em>à votre goût.</em></h2>
+<p>Un peu de chocolat, quelques fruits, une touche de citron… Choisissez vos variétés et indiquez les parfums qui vous feraient plaisir.</p>
+<p>À partir de <strong>12 pièces au total</strong>, avec au moins <strong>6 pièces par variété</strong>. Je vous confirme ensuite les saveurs et la disponibilité.</p>
+<button data-order="plateau" class="pill solid">Composer mon plateau</button></div></div></section>
+<section class="wrap block duo story" id="atelier">
+<div><div class="label">Dans les coulisses</div><h2>Bonjour, <em>moi c’est Aline.</em></h2>
+<p>En 2022, j’ai décidé de préparer mon CAP pâtisserie en parallèle de mon emploi. Une fois diplômée, j’ai ouvert mon atelier à Lieusaint pour faire de cette passion mon métier.</p>
+<p>J’aime partir de vos souvenirs, de vos goûts ou du thème de votre fête pour imaginer le dessert qui vous ressemble. Ici, tout se prépare à la commande.</p>
+<a class="under" href="#contact">Me parler de votre projet</a></div>
+<div class="portrait"><img src="assets/aline.jpeg" loading="lazy" alt="Aline décore un gâteau à la poche à douille dans son atelier"><svg aria-hidden="true"><use href="#flower"/></svg></div></section>
+<section id="entreprises" class="dark"><div class="wrap block"><div class="label">Pour les professionnels</div>
+<h2>Vos événements <em>d’entreprise.</em></h2>
+<div class="pros"><article><img src="assets/reception.jpeg" loading="lazy" alt="Buffet de réception réalisé par l’atelier"><h3>Buffets sur mesure</h3><p>Un petit déjeuner d’équipe, un séminaire ou un cocktail ? J’associe pièces sucrées et salées selon vos envies et le nombre de convives.</p><button class="under" data-order="buffet">Préparer un buffet</button></article>
+<article><img src="assets/fruits.jpeg" loading="lazy" alt="Fruits frais sur un gâteau à partager"><h3>Ateliers en équipe</h3><p>Réunissez vos collègues autour d’un atelier de pâtisserie. Ensemble, définissons le thème et le format de ce moment gourmand.</p><button class="under" data-order="pro">Organiser un atelier</button></article></div></div></section>
+<section class="wrap block faq" id="infos"><div><div class="label">Infos pratiques</div><h2>Vos <em>questions.</em></h2></div>
+<div>
+<details open><summary>Quand faut-il commander ?</summary><p>Pour un événement, contactez-moi de préférence au moins deux semaines à l’avance. Nous aurons le temps de choisir les parfums, les quantités et la décoration.</p></details>
+<details><summary>Comment composer un plateau ?</summary><p>Comptez au moins 12 mignardises et 6 de chaque variété choisie. Par exemple, vous pouvez prendre 6 choux et 6 macarons ou 12 choux. Vous pouvez aussi demander 7 choux et 8 macarons.</p><button class="under" data-order="plateau">Essayer le configurateur</button></details>
+<details><summary>Où récupérer ma commande ?</summary><p>Le retrait se fait à Lieusaint. La livraison est possible dans toute l’Île-de-France, avec des frais calculés selon la distance. Je vous confirme les détails sur le devis.</p></details>
+<details><summary>Combien de personnes pouvez-vous servir ?</summary><p>Pour les buffets de mignardises et petits fours salés, je peux préparer des plateaux pour un événement de 150 personnes. La date et le menu sont à confirmer ensemble.</p></details>
+<details><summary>Comment se passe la validation ?</summary><p>Après votre demande, je vérifie mes disponibilités et je prépare un devis personnalisé. Un acompte peut être demandé selon le montant. Cette maquette permet uniquement de simuler la demande.</p></details>
+</div></section></main>
+<footer id="contact"><div class="wrap"><div class="footline"><div><h2>Une envie <em>en tête ?</em></h2><button data-order="autre" class="pill solid">Préparer ma demande</button></div>
+<div><h3>L’Atelier d’Aline</h3><p>21 place du Colombier<br>77127 Lieusaint</p><p>07 65 78 76 65<br>latelier.daline77@gmail.com</p></div><div><h3>Horaires</h3><p>Du mardi au vendredi<br>8 h 30 – 19 h 30</p><p>Samedi<br>9 h 30 – 19 h</p></div>
+</div><div class="credit"><span>Maquette interactive par Aaro Studio · Aucun envoi ni paiement</span><span>Photos et logo de L’Atelier d’Aline</span></div></div></footer>
+<dialog id="viewer" aria-labelledby="viewName"><div class="viewpic"><img id="large" alt=""></div><div class="viewbottom"><h3 id="viewName"></h3><button class="pill solid" id="fromPhoto">Préparer ma demande</button></div><button class="close" aria-label="Fermer la photo" data-close><svg><use href="#cross"/></svg></button></dialog>
+<dialog id="builder" aria-labelledby="title"><div class="head"><div><div class="eyebrow">Démo · Sans envoi</div><h2 id="title" tabindex="-1">Mon plateau</h2></div><button class="close" aria-label="Fermer le formulaire" data-close><svg><use href="#cross"/></svg></button></div>
+<div class="scroll"><section id="step1">
+<p id="productIntro"><b>12 pièces minimum, dont 6 par variété choisie.</b> Le premier clic sur « + » ajoute 6 pièces. Ajustez ensuite à l’unité.</p>
+<div id="products"></div><div class="line"><button class="under" id="mix">Essayer 6 macarons et 6 choux</button><button id="clear" class="under">Tout retirer</button></div>
+</section>
+<section id="step2" hidden><div id="recap"></div>
+<form id="details">
+<div class="fields">
+<label>Type de demande<select id="type"><option value="plateau">Plateau de mignardises</option><option value="gateau">Gâteau sur mesure</option><option value="buffet">Buffet sucré ou salé</option><option value="pro">Atelier en entreprise</option><option value="autre">Autre projet</option></select></label>
+<label>Date souhaitée<input type="date" id="date" required></label>
+<label>Nombre de personnes<input type="number" min="1" step="1" id="guests" placeholder="Facultatif"></label>
+<label id="way">Organisation<select id="mode"><option>Retrait à Lieusaint</option><option>Livraison en Île-de-France</option></select></label>
+<label id="destination" hidden>Commune<input type="text" maxlength="70" id="town" placeholder="Ville de livraison"></label></div>
+<p class="notice" id="delay">Pour un événement, prévoyez si possible deux semaines d’avance.</p>
+<label>Vos envies et vos contraintes<textarea rows="3" maxlength="600" id="wish" placeholder="Parfums, thème, occasion, allergies à signaler…"></textarea></label>
+<p class="small">Les pièces et parfums sont donnés à titre d’exemple. La disponibilité reste à confirmer par Aline.</p>
+</form></section>
+<section id="step3" hidden><div class="summary" id="paper"></div><p class="small">Ce récapitulatif est une simulation. Rien n’a été transmis à l’atelier.</p>
+<div class="actions"><button id="copy" class="under">Copier le texte</button><button id="download" class="under">Télécharger le récapitulatif</button><button id="print" class="under">Imprimer</button></div>
+<p id="status" role="status"></p></section></div>
+<div id="bottom"><div id="countArea"><div class="line"><strong id="quantity">0 pièce</strong><small>12 minimum</small></div><progress id="progress" max="12" value="0" aria-label="Progression vers le minimum"></progress><p id="feedback" aria-live="polite"></p><button id="repair" class="under" hidden>Compléter le plateau</button></div>
+<div class="line"><button class="under" id="back" hidden>Retour</button><button class="pill solid" id="next">Continuer</button></div></div></dialog>
+<script src="app.js"></script></body></html>
